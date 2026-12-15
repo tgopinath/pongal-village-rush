@@ -1,0 +1,21 @@
+{
+    "name": "PongalRush.Editor",
+    "rootNamespace": "PongalRush.EditorTools",
+    "references": [
+        "PongalRush",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Fusion.Unity",
+        "Fusion.Unity.Editor",
+        "Unity.AI.Navigation"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "autoReferenced": false,
+    "noEngineReferences": false
+}
